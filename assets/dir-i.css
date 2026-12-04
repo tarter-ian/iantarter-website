@@ -598,7 +598,7 @@ li.mock::before, label.mock::before, .c-pdf.mock::before, .c-now.mock::before { 
 .x-i .c-me { color: var(--ink); }
 
 /* ONE TYPE SCALE (Ian, 2026-10-31: keep the hierarchy simple). Six sizes, each with one job; the name keeps its own.
-   14 labels and small print · 17 body, links and buttons · 20 intro lines · 22 titles · 26 the hero line · 58 page titles */
+   14 labels and small print, 17 body, links and buttons, 20 intro lines, 22 titles, 26 the hero line, 58 page titles */
 .x-i.x-i { --t14: 14px; --t17: 17px; --t20: 20px; --t22: 22px; --t26: 26px; --t58: 58px; }
 .x-i.x-i .c-type, .x-i.x-i .c-org, .x-i.x-i .meta, .x-i.x-i .s-case-meta, .x-i.x-i .c-links b, .x-i.x-i .s-form label,
 .x-i.x-i .s-case-facts dt, .x-i.x-i figcaption, .x-i.x-i .i-jobs .c-text { font-size: var(--t14); }
